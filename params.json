@@ -1,5 +1,5 @@
 {
-  "_note": "Calibrated 2026-10-12: work 97% / good 26% of days shown, attendance 60%, other B's show 45%. Mostly guesses until daily feedback.. show_rate 0.45 + inactive_share 0.106 anchored to PMA 70% sheet (Aug-Sep 2026: 30.1 paid hrs/wk per active B). B's fill all skill jobs before unskilled (car/lash); a_magnet_share = A's taking car/lash shifts (guess 0.5). Rough, still mostly guesses. 2026-10-23: after-board guesses use the board's skill-3 count x board_skill3_share (1.0 best vs 10-21..23 cutoffs: 12/18/24 hrs vs reported 12/18/28). Turnout-follows-work exponents made it worse; left at 0. 2026-11-07 refit on 11 reported days: board skill-3 share 0.75 weekdays, 0.4 weekends (A men take more on OT days); err 31.7 vs 37.1 at 1.0/1.0.",
+  "_note": "Calibrated 2026-10-12: work 97% / good 26% of days shown, attendance 60%, other B's show 45%. Mostly guesses until daily feedback.. show_rate 0.45 + inactive_share 0.106 anchored to PMA 70% sheet (Aug-Sep 2026: 30.1 paid hrs/wk per active B). B's fill all skill jobs before unskilled (car/lash); a_magnet_share = A's taking car/lash shifts (guess 0.5). Rough, still mostly guesses. 2026-10-23: after-board guesses use the board's skill-3 count x board_skill3_share (1.0 best vs 10-21..23 cutoffs: 12/18/24 hrs vs reported 12/18/28). Turnout-follows-work exponents made it worse; left at 0. 2026-11-07 refit on 11 reported days: board skill-3 share 0.75 weekdays, 0.4 weekends (A men take more on OT days); err 31.7 vs 37.1 at 1.0/1.0. 2026-11-30: Monday share 0.35 (guess, not fitted): Monday's board lists weekly house hires that A men take (62 skill-3 on 11-30 yet skill 3 ran out before 0/323).",
   "show_rate": 0.45,
   "night_share": 0.3,
   "qualified_share": 0.3,
@@ -42,5 +42,6 @@
   "board_skill3_share": 0.75,
   "turnout_today_exp": 0.0,
   "turnout_prev_exp": 0.0,
-  "board_skill3_share_weekend": 0.4
+  "board_skill3_share_weekend": 0.4,
+  "board_skill3_share_monday": 0.35
 }

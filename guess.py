@@ -135,7 +135,10 @@ def guess(day, runs, boards):
     # Posted boards also give the skill-3 job count (board_jobs.py); it beat the per-ship guess in guess_backtest.py
     P = sim.load_params()
     counts = board_jobs.final_versions()
-    share = lambda d: P["board_skill3_share_weekend"] if world_full(world, d) else P["board_skill3_share"]
+    # Monday boards list the week's house hires; A men take most of them (user rule), so far fewer reach B's.
+    share = lambda d: (P["board_skill3_share_weekend"] if world_full(world, d)
+                       else P.get("board_skill3_share_monday", P["board_skill3_share"]) if d.weekday() == 0
+                       else P["board_skill3_share"])
     world["good_override"] = {d: board_jobs.count(counts[d.isoformat()])["skill3"] * share(d)
                               for d in world["board"] if d.isoformat() in counts}
     res = sim.simulate(world, P, None, runs)
