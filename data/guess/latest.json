@@ -1,18 +1,13 @@
 {
- "made": "2026-11-30T13:16-08:00",
+ "made": "2026-12-01T01:58-08:00",
  "days": [
   {
    "date": "2026-12-01",
-   "basis": "schedule",
+   "basis": "board",
    "list": [
     {
      "name": "Ym Trophy",
      "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
-     "name": "Matson Kodiak",
-     "terminal": "MATSON/WST",
      "kind": "container"
     },
     {
@@ -21,49 +16,44 @@
      "kind": "container"
     },
     {
-     "name": "Mol Charisma",
-     "terminal": "WUT",
-     "kind": "container"
+     "name": "Union Mark",
+     "terminal": "?",
+     "kind": "ship"
     },
     {
-     "name": "Ever Match",
-     "terminal": "PCT",
-     "kind": "container"
-    },
-    {
-     "name": "Maersk Torino",
-     "terminal": "HUSKY",
-     "kind": "container"
+     "name": "Grand Pace",
+     "terminal": "EB1",
+     "kind": "car ship"
     }
    ],
-   "grain": null,
+   "grain": 1,
    "no_work": false,
-   "ships": 6,
-   "pct": 1,
+   "ships": 4,
+   "pct": 0,
    "skill3": {
-    "p_runs_out": 0.98,
-    "p_no_jobs": 0.0,
+    "p_runs_out": 1.0,
+    "p_no_jobs": 0.06,
     "mid": {
-     "hours": 6.0,
-     "spin": 111
+     "hours": 0.0,
+     "spin": 95
     },
     "early": {
      "hours": 0.0,
-     "spin": 282
+     "spin": 49
     },
     "late": {
-     "hours": 8.0,
-     "spin": 76
+     "hours": 0.0,
+     "spin": 165
     }
    },
    "skill": {
     "p_runs_out": 0.0,
     "p_no_jobs": 0.0
    },
-   "skill3_jobs": null,
+   "skill3_jobs": 3.0,
    "line": {
     "0": 35,
-    "6": 44,
+    "6": 43,
     "8": 18
    }
   },
@@ -97,9 +87,9 @@
      "kind": "container"
     },
     {
-     "name": "Venus Spirit",
-     "terminal": "BLAIR",
-     "kind": "car ship"
+     "name": "Ym Topmost",
+     "terminal": "HUSKY",
+     "kind": "container"
     },
     {
      "name": "Matson Tacoma",
@@ -112,42 +102,30 @@
    "ships": 7,
    "pct": 2,
    "skill3": {
-    "p_runs_out": 0.95,
-    "p_no_jobs": 0.0,
+    "p_runs_out": 0.96,
+    "p_no_jobs": 0.01,
     "mid": {
      "hours": 8.0,
-     "spin": 288
+     "spin": 302
     },
     "early": {
      "hours": 6.0,
-     "spin": 304
+     "spin": 317
     },
     "late": {
      "hours": 14.0,
-     "spin": 5
+     "spin": 17
     }
    },
    "skill": {
     "p_runs_out": 0.0,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 16.0,
-     "spin": 111
-    },
-    "early": {
-     "hours": 16.0,
-     "spin": 111
-    },
-    "late": {
-     "hours": 16.0,
-     "spin": 111
-    }
+    "p_no_jobs": 0.0
    },
    "skill3_jobs": null,
    "line": {
     "0": 18,
     "6": 26,
-    "8": 6,
+    "8": 7,
     "12": 31,
     "14": 11,
     "16": 4
@@ -183,11 +161,6 @@
      "kind": "car ship"
     },
     {
-     "name": "Thalatta",
-     "terminal": "EB1",
-     "kind": "car ship"
-    },
-    {
      "name": "Hyundai Supreme",
      "terminal": "WUT",
      "kind": "container"
@@ -195,50 +168,38 @@
    ],
    "grain": null,
    "no_work": false,
-   "ships": 7,
+   "ships": 6,
    "pct": 1,
    "skill3": {
     "p_runs_out": 0.98,
-    "p_no_jobs": 0.01,
+    "p_no_jobs": 0.0,
     "mid": {
      "hours": 14.0,
-     "spin": 152
+     "spin": 185
     },
     "early": {
      "hours": 8.0,
-     "spin": 243
+     "spin": 328
     },
     "late": {
      "hours": 16.0,
-     "spin": 263
+     "spin": 300
     }
    },
    "skill": {
-    "p_runs_out": 0.01,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 18.0,
-     "spin": 245
-    },
-    "early": {
-     "hours": 18.0,
-     "spin": 245
-    },
-    "late": {
-     "hours": 18.0,
-     "spin": 245
-    }
+    "p_runs_out": 0.0,
+    "p_no_jobs": 0.0
    },
    "skill3_jobs": null,
    "line": {
     "0": 11,
-    "6": 16,
+    "6": 15,
     "8": 5,
     "12": 19,
     "14": 6,
     "16": 3,
-    "18": 23,
-    "20": 8,
+    "18": 22,
+    "20": 7,
     "22": 3,
     "24": 2
    }
@@ -247,6 +208,11 @@
    "date": "2026-12-04",
    "basis": "schedule",
    "list": [
+    {
+     "name": "Maersk Torino",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
     {
      "name": "Matson Anchorage",
      "terminal": "MATSON/WST",
@@ -263,7 +229,7 @@
      "kind": "container"
     },
     {
-     "name": "Arc Endeavor",
+     "name": "Glovis Sunrise",
      "terminal": "EB1",
      "kind": "car ship"
     },
@@ -275,56 +241,56 @@
    ],
    "grain": null,
    "no_work": false,
-   "ships": 5,
+   "ships": 6,
    "pct": 0,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.01,
+    "p_no_jobs": 0.0,
     "mid": {
-     "hours": 12.0,
-     "spin": 112
+     "hours": 14.0,
+     "spin": 255
     },
     "early": {
      "hours": 8.0,
-     "spin": 44
+     "spin": 237
     },
     "late": {
-     "hours": 16.0,
-     "spin": 8
+     "hours": 20.0,
+     "spin": 52
     }
    },
    "skill": {
     "p_runs_out": 0.01,
     "p_no_jobs": 0.0,
     "mid": {
-     "hours": 30.0,
-     "spin": 172
+     "hours": 26.0,
+     "spin": 84
     },
     "early": {
-     "hours": 24.0,
-     "spin": 330
+     "hours": 26.0,
+     "spin": 84
     },
     "late": {
-     "hours": 30.0,
-     "spin": 230
+     "hours": 26.0,
+     "spin": 84
     }
    },
    "skill3_jobs": null,
    "line": {
-    "0": 8,
-    "6": 11,
+    "0": 7,
+    "6": 10,
     "8": 4,
     "12": 13,
     "14": 4,
     "16": 3,
     "18": 15,
-    "20": 4,
-    "22": 3,
+    "20": 3,
+    "22": 4,
     "24": 20,
     "26": 5,
     "28": 2,
     "30": 2,
-    "32": 2
+    "32": 1
    }
   },
   {
@@ -342,16 +308,6 @@
      "kind": "container"
     },
     {
-     "name": "Arc Endeavor",
-     "terminal": "BLAIR",
-     "kind": "car ship"
-    },
-    {
-     "name": "Ocean Freedom",
-     "terminal": "EB1",
-     "kind": "multipurpose"
-    },
-    {
      "name": "Vienna Express",
      "terminal": "HUSKY",
      "kind": "container"
@@ -359,38 +315,38 @@
    ],
    "grain": null,
    "no_work": false,
-   "ships": 5,
+   "ships": 3,
    "pct": 0,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.04,
+    "p_no_jobs": 0.02,
     "mid": {
      "hours": 0.0,
-     "spin": 45
+     "spin": 55
     },
     "early": {
      "hours": 0.0,
-     "spin": 32
+     "spin": 31
     },
     "late": {
      "hours": 0.0,
-     "spin": 72
+     "spin": 85
     }
    },
    "skill": {
-    "p_runs_out": 0.24,
+    "p_runs_out": 0.31,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 288
+     "spin": 287
     },
     "early": {
      "hours": 0.0,
-     "spin": 257
+     "spin": 254
     },
     "late": {
      "hours": 0.0,
-     "spin": 324
+     "spin": 316
     }
    },
    "skill3_jobs": null,
@@ -413,14 +369,14 @@
      "kind": "container"
     },
     {
-     "name": "Ocean Freedom",
-     "terminal": "EB1",
-     "kind": "multipurpose"
-    },
-    {
      "name": "Vienna Express",
      "terminal": "HUSKY",
      "kind": "container"
+    },
+    {
+     "name": "Arc Endeavor",
+     "terminal": "EB1",
+     "kind": "car ship"
     },
     {
      "name": "Ym Cosmos",
@@ -437,37 +393,37 @@
     "p_no_jobs": 0.03,
     "mid": {
      "hours": 0.0,
-     "spin": 161
+     "spin": 154
     },
     "early": {
      "hours": 0.0,
-     "spin": 92
+     "spin": 84
     },
     "late": {
      "hours": 0.0,
-     "spin": 259
+     "spin": 240
     }
    },
    "skill": {
-    "p_runs_out": 0.46,
+    "p_runs_out": 0.49,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 8.0,
-     "spin": 291
+     "spin": 276
     },
     "early": {
      "hours": 8.0,
-     "spin": 247
+     "spin": 218
     },
     "late": {
      "hours": 8.0,
-     "spin": 324
+     "spin": 326
     }
    },
    "skill3_jobs": null,
    "line": {
     "0": 33,
-    "8": 81,
+    "8": 79,
     "10": 3
    }
   },
@@ -484,15 +440,25 @@
      "name": "Ym Cosmos",
      "terminal": "WUT",
      "kind": "container"
+    },
+    {
+     "name": "Arc Endeavor",
+     "terminal": "BLAIR",
+     "kind": "car ship"
+    },
+    {
+     "name": "Ocean Freedom",
+     "terminal": "EB1",
+     "kind": "multipurpose"
     }
    ],
    "grain": null,
    "no_work": false,
-   "ships": 2,
+   "ships": 4,
    "pct": 0,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.02,
+    "p_no_jobs": 0.03,
     "mid": {
      "hours": 0.0,
      "spin": 69
@@ -503,28 +469,28 @@
     },
     "late": {
      "hours": 0.0,
-     "spin": 103
+     "spin": 100
     }
    },
    "skill": {
-    "p_runs_out": 0.11,
+    "p_runs_out": 0.04,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 309
+     "spin": 310
     },
     "early": {
      "hours": 0.0,
-     "spin": 283
+     "spin": 277
     },
     "late": {
      "hours": 0.0,
-     "spin": 336
+     "spin": 323
     }
    },
    "skill3_jobs": null,
    "line": {
-    "0": 101
+    "0": 99
    }
   }
  ]
