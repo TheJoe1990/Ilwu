@@ -30,4 +30,4 @@ date,contributor,class,shift,hours_before,spin,result,job,terminal,vessel,turnou
 2026-12-01,b-day-01,B,day,,,day_off,,,,,"Out sick (flu)."
 2026-12-02,b-day-01,B,day,,,day_off,,,,,"Out sick (flu)."
 2026-12-03,b-day-01,B,day,,,day_off,,,,,"Out sick (flu)."
-2026-12-09,b-day-01,B,day,,257,other,Hustler,,,,"Truck."
+2026-12-09,b-day-01,B,day,0,257,other,Hustler,,,,"Truck."
