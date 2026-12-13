@@ -31,5 +31,5 @@ date,contributor,class,shift,hours_before,spin,result,job,terminal,vessel,turnou
 2026-12-02,b-day-01,B,day,,,day_off,,,,,"Out sick (flu)."
 2026-12-03,b-day-01,B,day,,,day_off,,,,,"Out sick (flu)."
 2026-12-09,b-day-01,B,day,0,257,other,Hustler,,,,"Truck."
-2026-12-12,b-day-01,B,day,0,158,,,,,,"Sat OT. Line cutoff: last strad went out 2 people ahead of the user (user at 0 hrs, spin 158), so to a 0-hr B with spin just under 158. User's own job not reported. Logged from the PC 12-13 (dino agent unreachable)."
-2026-12-13,b-day-01,B,day,,117,,,,,,"Sun OT. Line cutoff: last strad went to a B at 8 hrs, spin 248. User's hours and own job not reported. Logged from the PC 12-13 (dino agent unreachable)."
+2026-12-12,b-day-01,B,day,0,158,hustler,Hustler,,,,"Sat OT. Got a truck. Line cutoff: last strad went out 2 people ahead of the user (user at 0 hrs, spin 158), so to a 0-hr B with spin just under 158. Logged from the PC 12-13 (dino agent unreachable)."
+2026-12-13,b-day-01,B,day,8,117,skill3,Strad,,,,"Sun OT. Got a strad at 8 hrs / spin 117. Line cutoff: last strad went to a B at 8 hrs, spin 248. Logged from the PC 12-13 (dino agent unreachable)."
