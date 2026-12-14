@@ -1,17 +1,17 @@
 {
  "summary": {
   "schedule": {
-   "days": 19,
-   "avg_off_hours": 2.5,
-   "avg_off_people": 16,
-   "people_days": 16,
+   "days": 21,
+   "avg_off_hours": 2.6,
+   "avg_off_people": 18,
+   "people_days": 18,
    "missed_not_out": 1
   },
   "board": {
-   "days": 17,
-   "avg_off_hours": 2.5,
-   "avg_off_people": 21,
-   "people_days": 13,
+   "days": 19,
+   "avg_off_hours": 2.7,
+   "avg_off_people": 24,
+   "people_days": 15,
    "missed_not_out": 1
   }
  },
@@ -419,6 +419,66 @@
    ],
    "off_hours": -7.1,
    "off_people": -31
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "skill3",
+   "basis": "board",
+   "guess": [
+    0.0,
+    110
+   ],
+   "reported": [
+    0.0,
+    155
+   ],
+   "off_hours": -0.3,
+   "off_people": -15
+  },
+  {
+   "date": "2026-12-12",
+   "kind": "skill3",
+   "basis": "schedule",
+   "guess": [
+    0.0,
+    96
+   ],
+   "reported": [
+    0.0,
+    155
+   ],
+   "off_hours": -0.3,
+   "off_people": -19
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "skill3",
+   "basis": "board",
+   "guess": [
+    0.0,
+    154
+   ],
+   "reported": [
+    8.0,
+    248
+   ],
+   "off_hours": -8.5,
+   "off_people": -73
+  },
+  {
+   "date": "2026-12-13",
+   "kind": "skill3",
+   "basis": "schedule",
+   "guess": [
+    0.0,
+    337
+   ],
+   "reported": [
+    8.0,
+    248
+   ],
+   "off_hours": -7.5,
+   "off_people": -57
   },
   {
    "date": "2026-10-28",
