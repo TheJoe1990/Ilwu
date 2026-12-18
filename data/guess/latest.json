@@ -1,20 +1,10 @@
 {
- "made": "2026-12-18T11:41-08:00",
+ "made": "2026-12-18T15:36-08:00",
  "days": [
   {
    "date": "2026-12-19",
-   "basis": "schedule",
+   "basis": "board",
    "list": [
-    {
-     "name": "Frankfurt Express",
-     "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
-     "name": "Ym Wealth",
-     "terminal": "WUT",
-     "kind": "container"
-    },
     {
      "name": "One Manhattan",
      "terminal": "HUSKY",
@@ -24,45 +14,50 @@
      "name": "Jupiter Spirit",
      "terminal": "BLAIR",
      "kind": "car ship"
+    },
+    {
+     "name": "Matson Kodiak",
+     "terminal": "MATSON/WST",
+     "kind": "container"
     }
    ],
-   "grain": null,
+   "grain": 1,
    "no_work": false,
-   "ships": 4,
+   "ships": 3,
    "pct": 0,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.0,
+    "p_no_jobs": 0.03,
     "mid": {
-     "hours": 0.0,
-     "spin": 69
-    },
-    "early": {
      "hours": 0.0,
      "spin": 44
     },
+    "early": {
+     "hours": 0.0,
+     "spin": 27
+    },
     "late": {
      "hours": 0.0,
-     "spin": 102
+     "spin": 62
     }
    },
    "skill": {
-    "p_runs_out": 0.1,
+    "p_runs_out": 0.01,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 315
+     "spin": 326
     },
     "early": {
      "hours": 0.0,
-     "spin": 294
+     "spin": 324
     },
     "late": {
      "hours": 0.0,
-     "spin": 338
+     "spin": 339
     }
    },
-   "skill3_jobs": null,
+   "skill3_jobs": 4.4,
    "line": {
     "0": 114
    }
@@ -93,41 +88,41 @@
    "pct": 0,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.01,
+    "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 214
+     "spin": 224
     },
     "early": {
      "hours": 0.0,
-     "spin": 136
+     "spin": 141
     },
     "late": {
      "hours": 0.0,
-     "spin": 328
+     "spin": 330
     }
    },
    "skill": {
-    "p_runs_out": 0.57,
+    "p_runs_out": 0.66,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 8.0,
-     "spin": 259
+     "spin": 246
     },
     "early": {
      "hours": 8.0,
-     "spin": 201
+     "spin": 191
     },
     "late": {
      "hours": 8.0,
-     "spin": 310
+     "spin": 306
     }
    },
    "skill3_jobs": null,
    "line": {
     "0": 31,
-    "8": 84,
-    "10": 2
+    "8": 83,
+    "10": 3
    }
   },
   {
@@ -156,7 +151,7 @@
     },
     {
      "name": "Cielo Ace",
-     "terminal": "EB1",
+     "terminal": "BLAIR",
      "kind": "car ship"
     }
    ],
@@ -169,36 +164,36 @@
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 118
+     "spin": 127
     },
     "early": {
      "hours": 0.0,
-     "spin": 73
+     "spin": 75
     },
     "late": {
      "hours": 0.0,
-     "spin": 171
+     "spin": 177
     }
    },
    "skill": {
-    "p_runs_out": 0.04,
+    "p_runs_out": 0.02,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 329
+     "spin": 339
     },
     "early": {
      "hours": 0.0,
-     "spin": 292
+     "spin": 315
     },
     "late": {
      "hours": 0.0,
-     "spin": 342
+     "spin": 341
     }
    },
    "skill3_jobs": null,
    "line": {
-    "0": 100
+    "0": 98
    }
   },
   {
@@ -219,11 +214,16 @@
      "name": "Lake Tazawa",
      "terminal": "EB1",
      "kind": "car ship"
+    },
+    {
+     "name": "Cielo Ace",
+     "terminal": "EB1",
+     "kind": "car ship"
     }
    ],
    "grain": null,
    "no_work": false,
-   "ships": 3,
+   "ships": 4,
    "pct": 1,
    "skill3": {
     "p_runs_out": 1.0,
@@ -234,11 +234,11 @@
     },
     "early": {
      "hours": 0.0,
-     "spin": 209
+     "spin": 194
     },
     "late": {
      "hours": 6.0,
-     "spin": 119
+     "spin": 113
     }
    },
    "skill": {
@@ -246,21 +246,21 @@
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 8.0,
-     "spin": 190
+     "spin": 216
     },
     "early": {
      "hours": 8.0,
-     "spin": 104
+     "spin": 52
     },
     "late": {
      "hours": 8.0,
-     "spin": 293
+     "spin": 258
     }
    },
    "skill3_jobs": null,
    "line": {
     "0": 35,
-    "6": 51,
+    "6": 50,
     "8": 13
    }
   },
@@ -289,14 +289,14 @@
      "kind": "container"
     },
     {
-     "name": "Lapis Arrow",
-     "terminal": "BLAIR",
-     "kind": "car ship"
-    },
-    {
      "name": "Green Ocean",
      "terminal": "T7",
      "kind": "container"
+    },
+    {
+     "name": "Lapis Arrow",
+     "terminal": "BLAIR",
+     "kind": "car ship"
     },
     {
      "name": "Matson Anchorage",
@@ -313,41 +313,41 @@
     "p_no_jobs": 0.01,
     "mid": {
      "hours": 8.0,
-     "spin": 33
+     "spin": 20
     },
     "early": {
      "hours": 6.0,
-     "spin": 16
+     "spin": 32
     },
     "late": {
      "hours": 8.0,
-     "spin": 327
+     "spin": 280
     }
    },
    "skill": {
-    "p_runs_out": 0.04,
+    "p_runs_out": 0.01,
     "p_no_jobs": 0.0,
     "mid": {
-     "hours": 14.0,
-     "spin": 206
+     "hours": 16.0,
+     "spin": 83
     },
     "early": {
      "hours": 14.0,
-     "spin": 58
+     "spin": 234
     },
     "late": {
      "hours": 16.0,
-     "spin": 214
+     "spin": 218
     }
    },
    "skill3_jobs": null,
    "line": {
-    "0": 19,
+    "0": 18,
     "6": 25,
     "8": 8,
     "12": 34,
     "14": 8,
-    "16": 3
+    "16": 4
    }
   },
   {
@@ -384,31 +384,31 @@
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 8.0,
-     "spin": 125
+     "spin": 120
     },
     "early": {
      "hours": 6.0,
-     "spin": 155
+     "spin": 185
     },
     "late": {
      "hours": 12.0,
-     "spin": 56
+     "spin": 36
     }
    },
    "skill": {
-    "p_runs_out": 0.34,
+    "p_runs_out": 0.32,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 18.0,
-     "spin": 305
+     "spin": 332
     },
     "early": {
      "hours": 18.0,
-     "spin": 168
+     "spin": 198
     },
     "late": {
      "hours": 22.0,
-     "spin": 34
+     "spin": 11
     }
    },
    "skill3_jobs": null,
@@ -422,7 +422,7 @@
     "18": 29,
     "20": 6,
     "22": 3,
-    "24": 3
+    "24": 2
    }
   },
   {
