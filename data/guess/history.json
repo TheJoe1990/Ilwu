@@ -4001,39 +4001,39 @@
  "2026-12-20": {
   "schedule": {
    "line": {
-    "0": 31,
+    "0": 32,
     "10": 3,
-    "8": 84
+    "8": 82
    },
-   "made": "2026-12-19T07:50-08:00",
+   "made": "2026-12-19T11:45-08:00",
    "skill": {
     "early": {
      "hours": 8.0,
-     "spin": 201
+     "spin": 188
     },
     "late": {
      "hours": 8.0,
-     "spin": 298
+     "spin": 299
     },
     "mid": {
      "hours": 8.0,
-     "spin": 258
+     "spin": 241
     },
     "p_no_jobs": 0.0,
-    "p_runs_out": 0.68
+    "p_runs_out": 0.75
    },
    "skill3": {
     "early": {
      "hours": 0.0,
-     "spin": 125
+     "spin": 131
     },
     "late": {
      "hours": 0.0,
-     "spin": 332
+     "spin": 301
     },
     "mid": {
      "hours": 0.0,
-     "spin": 212
+     "spin": 202
     },
     "p_no_jobs": 0.0,
     "p_runs_out": 1.0
@@ -4043,40 +4043,40 @@
  "2026-12-21": {
   "schedule": {
    "line": {
-    "0": 99
+    "0": 98
    },
-   "made": "2026-12-19T07:50-08:00",
+   "made": "2026-12-19T11:45-08:00",
    "skill": {
     "early": {
      "hours": 0.0,
-     "spin": 301
+     "spin": 303
     },
     "late": {
      "hours": 0.0,
-     "spin": 333
+     "spin": 342
     },
     "mid": {
      "hours": 0.0,
-     "spin": 313
+     "spin": 319
     },
     "p_no_jobs": 0.0,
-    "p_runs_out": 0.04
+    "p_runs_out": 0.01
    },
    "skill3": {
     "early": {
      "hours": 0.0,
-     "spin": 84
+     "spin": 79
     },
     "late": {
      "hours": 0.0,
-     "spin": 176
+     "spin": 175
     },
     "mid": {
      "hours": 0.0,
-     "spin": 118
+     "spin": 120
     },
-    "p_no_jobs": 0.01,
-    "p_runs_out": 1.0
+    "p_no_jobs": 0.0,
+    "p_runs_out": 0.99
    }
   }
  },
@@ -4084,22 +4084,22 @@
   "schedule": {
    "line": {
     "0": 35,
-    "6": 50,
-    "8": 14
+    "6": 51,
+    "8": 13
    },
-   "made": "2026-12-19T07:50-08:00",
+   "made": "2026-12-19T11:45-08:00",
    "skill": {
     "early": {
-     "hours": 6.0,
-     "spin": 350
+     "hours": 8.0,
+     "spin": 101
     },
     "late": {
      "hours": 8.0,
-     "spin": 218
+     "spin": 255
     },
     "mid": {
      "hours": 8.0,
-     "spin": 140
+     "spin": 231
     },
     "p_no_jobs": 0.0,
     "p_runs_out": 0.04
@@ -4107,15 +4107,15 @@
    "skill3": {
     "early": {
      "hours": 0.0,
-     "spin": 182
+     "spin": 177
     },
     "late": {
      "hours": 6.0,
-     "spin": 124
+     "spin": 79
     },
     "mid": {
      "hours": 0.0,
-     "spin": 332
+     "spin": 316
     },
     "p_no_jobs": 0.0,
     "p_runs_out": 1.0
@@ -4126,41 +4126,41 @@
   "schedule": {
    "line": {
     "0": 18,
-    "12": 33,
-    "14": 8,
+    "12": 34,
+    "14": 9,
     "16": 4,
     "6": 25,
     "8": 8
    },
-   "made": "2026-12-19T07:50-08:00",
+   "made": "2026-12-19T11:45-08:00",
    "skill": {
     "early": {
      "hours": 12.0,
-     "spin": 261
+     "spin": 345
     },
     "late": {
-     "hours": 16.0,
-     "spin": 125
+     "hours": 14.0,
+     "spin": 257
     },
     "mid": {
      "hours": 14.0,
-     "spin": 144
+     "spin": 203
     },
     "p_no_jobs": 0.0,
-    "p_runs_out": 0.02
+    "p_runs_out": 0.01
    },
    "skill3": {
     "early": {
      "hours": 6.0,
-     "spin": 57
+     "spin": 41
     },
     "late": {
      "hours": 8.0,
-     "spin": 343
+     "spin": 326
     },
     "mid": {
      "hours": 8.0,
-     "spin": 25
+     "spin": 72
     },
     "p_no_jobs": 0.01,
     "p_runs_out": 0.99
@@ -4170,46 +4170,46 @@
  "2026-12-24": {
   "schedule": {
    "line": {
-    "0": 14,
-    "12": 24,
+    "0": 13,
+    "12": 23,
     "14": 7,
     "16": 3,
     "18": 28,
-    "20": 6,
+    "20": 7,
     "22": 3,
     "24": 3,
     "6": 18,
     "8": 6
    },
-   "made": "2026-12-19T07:50-08:00",
+   "made": "2026-12-19T11:45-08:00",
    "skill": {
     "early": {
      "hours": 18.0,
-     "spin": 182
+     "spin": 168
     },
     "late": {
-     "hours": 22.0,
-     "spin": 170
+     "hours": 20.0,
+     "spin": 297
     },
     "mid": {
-     "hours": 20.0,
-     "spin": 55
+     "hours": 18.0,
+     "spin": 299
     },
     "p_no_jobs": 0.0,
-    "p_runs_out": 0.33
+    "p_runs_out": 0.32
    },
    "skill3": {
     "early": {
      "hours": 6.0,
-     "spin": 86
+     "spin": 160
     },
     "late": {
      "hours": 8.0,
-     "spin": 320
+     "spin": 351
     },
     "mid": {
      "hours": 8.0,
-     "spin": 85
+     "spin": 103
     },
     "p_no_jobs": 0.0,
     "p_runs_out": 1.0
@@ -4219,7 +4219,7 @@
  "2026-12-25": {
   "schedule": {
    "line": {},
-   "made": "2026-12-19T07:50-08:00",
+   "made": "2026-12-19T11:45-08:00",
    "skill": {
     "p_no_jobs": null,
     "p_runs_out": null
@@ -4227,6 +4227,46 @@
    "skill3": {
     "p_no_jobs": null,
     "p_runs_out": null
+   }
+  }
+ },
+ "2026-12-26": {
+  "schedule": {
+   "line": {
+    "0": 115
+   },
+   "made": "2026-12-19T11:45-08:00",
+   "skill": {
+    "early": {
+     "hours": 0.0,
+     "spin": 265
+    },
+    "late": {
+     "hours": 0.0,
+     "spin": 334
+    },
+    "mid": {
+     "hours": 0.0,
+     "spin": 300
+    },
+    "p_no_jobs": 0.0,
+    "p_runs_out": 0.34
+   },
+   "skill3": {
+    "early": {
+     "hours": 0.0,
+     "spin": 63
+    },
+    "late": {
+     "hours": 0.0,
+     "spin": 146
+    },
+    "mid": {
+     "hours": 0.0,
+     "spin": 104
+    },
+    "p_no_jobs": 0.0,
+    "p_runs_out": 1.0
    }
   }
  }
