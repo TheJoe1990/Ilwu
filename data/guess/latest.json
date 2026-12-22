@@ -1,59 +1,6 @@
 {
- "made": "2026-12-22T03:24-08:00",
+ "made": "2026-12-22T11:12-08:00",
  "days": [
-  {
-   "date": "2026-12-22",
-   "basis": "board",
-   "list": [
-    {
-     "name": "Ever Mild",
-     "terminal": "PCT",
-     "kind": "container"
-    }
-   ],
-   "grain": 1,
-   "no_work": false,
-   "ships": 1,
-   "pct": 1,
-   "skill3": {
-    "p_runs_out": 1.0,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 0.0,
-     "spin": 280
-    },
-    "early": {
-     "hours": 0.0,
-     "spin": 198
-    },
-    "late": {
-     "hours": 6.0,
-     "spin": 24
-    }
-   },
-   "skill": {
-    "p_runs_out": 0.64,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 8.0,
-     "spin": 86
-    },
-    "early": {
-     "hours": 6.0,
-     "spin": 341
-    },
-    "late": {
-     "hours": 8.0,
-     "spin": 207
-    }
-   },
-   "skill3_jobs": 9.0,
-   "line": {
-    "0": 35,
-    "6": 48,
-    "8": 18
-   }
-  },
   {
    "date": "2026-12-23",
    "basis": "schedule",
@@ -80,42 +27,42 @@
    "pct": 0,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.07,
+    "p_no_jobs": 0.12,
     "mid": {
      "hours": 0.0,
-     "spin": 235
+     "spin": 225
     },
     "early": {
      "hours": 0.0,
-     "spin": 107
+     "spin": 101
     },
     "late": {
      "hours": 6.0,
-     "spin": 70
+     "spin": 64
     }
    },
    "skill": {
-    "p_runs_out": 0.24,
+    "p_runs_out": 0.21,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 14.0,
-     "spin": 81
+     "spin": 24
     },
     "early": {
      "hours": 12.0,
-     "spin": 301
+     "spin": 187
     },
     "late": {
      "hours": 14.0,
-     "spin": 293
+     "spin": 287
     }
    },
    "skill3_jobs": null,
    "line": {
-    "0": 18,
+    "0": 19,
     "6": 25,
-    "8": 10,
-    "12": 34,
+    "8": 11,
+    "12": 33,
     "14": 10,
     "16": 4
    }
@@ -125,11 +72,6 @@
    "basis": "schedule",
    "list": [
     {
-     "name": "Ym Throne",
-     "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
      "name": "Green Ocean",
      "terminal": "T7",
      "kind": "container"
@@ -137,51 +79,51 @@
    ],
    "grain": null,
    "no_work": false,
-   "ships": 2,
+   "ships": 1,
    "pct": 0,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.17,
+    "p_no_jobs": 0.29,
     "mid": {
      "hours": 0.0,
-     "spin": 169
+     "spin": 100
     },
     "early": {
      "hours": 0.0,
-     "spin": 69
+     "spin": 41
     },
     "late": {
      "hours": 0.0,
-     "spin": 332
+     "spin": 198
     }
    },
    "skill": {
-    "p_runs_out": 0.77,
+    "p_runs_out": 0.81,
     "p_no_jobs": 0.0,
     "mid": {
-     "hours": 18.0,
-     "spin": 15
+     "hours": 16.0,
+     "spin": 51
     },
     "early": {
      "hours": 12.0,
-     "spin": 337
+     "spin": 232
     },
     "late": {
      "hours": 18.0,
-     "spin": 230
+     "spin": 147
     }
    },
    "skill3_jobs": null,
    "line": {
     "0": 13,
-    "6": 19,
-    "8": 7,
+    "6": 20,
+    "8": 5,
     "12": 25,
     "14": 9,
     "16": 3,
     "18": 28,
-    "20": 7,
-    "22": 5,
+    "20": 8,
+    "22": 8,
     "24": 0
    }
   },
@@ -190,11 +132,6 @@
    "basis": "schedule",
    "list": [
     {
-     "name": "Ym Throne",
-     "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
      "name": "Morning Claire",
      "terminal": "EB1",
      "kind": "car ship"
@@ -202,7 +139,7 @@
    ],
    "grain": null,
    "no_work": true,
-   "ships": 2,
+   "ships": 1,
    "pct": 0,
    "skill3": {
     "p_runs_out": null,
@@ -256,39 +193,39 @@
    "pct": 2,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.01,
+    "p_no_jobs": 0.04,
     "mid": {
      "hours": 0.0,
-     "spin": 68
+     "spin": 60
     },
     "early": {
      "hours": 0.0,
-     "spin": 40
+     "spin": 29
     },
     "late": {
      "hours": 0.0,
-     "spin": 107
+     "spin": 96
     }
    },
    "skill": {
-    "p_runs_out": 0.3,
+    "p_runs_out": 0.37,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 303
+     "spin": 296
     },
     "early": {
      "hours": 0.0,
-     "spin": 264
+     "spin": 251
     },
     "late": {
      "hours": 0.0,
-     "spin": 334
+     "spin": 332
     }
    },
    "skill3_jobs": null,
    "line": {
-    "0": 117
+    "0": 116
    }
   },
   {
@@ -322,41 +259,41 @@
    "pct": 2,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.01,
-    "mid": {
-     "hours": 8.0,
-     "spin": 1
-    },
-    "early": {
-     "hours": 0.0,
-     "spin": 209
-    },
-    "late": {
-     "hours": 8.0,
-     "spin": 80
-    }
-   },
-   "skill": {
-    "p_runs_out": 0.21,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 8.0,
-     "spin": 305
+     "spin": 3
     },
     "early": {
-     "hours": 8.0,
-     "spin": 242
+     "hours": 0.0,
+     "spin": 195
     },
     "late": {
      "hours": 8.0,
-     "spin": 338
+     "spin": 75
+    }
+   },
+   "skill": {
+    "p_runs_out": 0.2,
+    "p_no_jobs": 0.0,
+    "mid": {
+     "hours": 8.0,
+     "spin": 314
+    },
+    "early": {
+     "hours": 8.0,
+     "spin": 253
+    },
+    "late": {
+     "hours": 8.0,
+     "spin": 342
     }
    },
    "skill3_jobs": null,
    "line": {
     "0": 32,
-    "8": 76,
-    "10": 5
+    "8": 78,
+    "10": 4
    }
   },
   {
@@ -405,10 +342,10 @@
    "pct": 2,
    "skill3": {
     "p_runs_out": 0.93,
-    "p_no_jobs": 0.01,
+    "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 184
+     "spin": 188
     },
     "early": {
      "hours": 0.0,
@@ -416,7 +353,7 @@
     },
     "late": {
      "hours": 0.0,
-     "spin": 249
+     "spin": 250
     }
    },
    "skill": {
@@ -424,20 +361,103 @@
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 330
+     "spin": 283
     },
     "early": {
      "hours": 0.0,
-     "spin": 305
+     "spin": 283
     },
     "late": {
      "hours": 0.0,
-     "spin": 330
+     "spin": 283
     }
    },
    "skill3_jobs": null,
    "line": {
     "0": 97
+   }
+  },
+  {
+   "date": "2026-12-29",
+   "basis": "schedule",
+   "list": [
+    {
+     "name": "Ym Throne",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
+    {
+     "name": "Ever Smile",
+     "terminal": "PCT",
+     "kind": "container"
+    },
+    {
+     "name": "Santa Rita",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
+    {
+     "name": "Budapest Express",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
+    {
+     "name": "One Modern",
+     "terminal": "WUT",
+     "kind": "container"
+    },
+    {
+     "name": "Lyra Leader",
+     "terminal": "BLAIR",
+     "kind": "car ship"
+    },
+    {
+     "name": "Crystal Ace",
+     "terminal": "BLAIR",
+     "kind": "car ship"
+    }
+   ],
+   "grain": null,
+   "no_work": false,
+   "ships": 7,
+   "pct": 1,
+   "skill3": {
+    "p_runs_out": 0.9,
+    "p_no_jobs": 0.0,
+    "mid": {
+     "hours": 6.0,
+     "spin": 251
+    },
+    "early": {
+     "hours": 6.0,
+     "spin": 24
+    },
+    "late": {
+     "hours": 8.0,
+     "spin": 103
+    }
+   },
+   "skill": {
+    "p_runs_out": 0.01,
+    "p_no_jobs": 0.0,
+    "mid": {
+     "hours": 6.0,
+     "spin": 325
+    },
+    "early": {
+     "hours": 6.0,
+     "spin": 258
+    },
+    "late": {
+     "hours": 8.0,
+     "spin": 138
+    }
+   },
+   "skill3_jobs": null,
+   "line": {
+    "0": 34,
+    "6": 46,
+    "8": 16
    }
   }
  ]
