@@ -1,74 +1,6 @@
 {
- "made": "2026-12-27T06:27-08:00",
+ "made": "2026-12-27T11:38-08:00",
  "days": [
-  {
-   "date": "2026-12-27",
-   "basis": "board",
-   "list": [
-    {
-     "name": "Ever Elite",
-     "terminal": "PCT",
-     "kind": "container"
-    },
-    {
-     "name": "One Maestro",
-     "terminal": "WUT",
-     "kind": "container"
-    },
-    {
-     "name": "Ym Throne",
-     "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
-     "name": "Lake Tawaza",
-     "terminal": "EB1",
-     "kind": "car ship"
-    }
-   ],
-   "grain": 1,
-   "no_work": false,
-   "ships": 4,
-   "pct": 1,
-   "skill3": {
-    "p_runs_out": 1.0,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 0.0,
-     "spin": 256
-    },
-    "early": {
-     "hours": 0.0,
-     "spin": 167
-    },
-    "late": {
-     "hours": 0.0,
-     "spin": 339
-    }
-   },
-   "skill": {
-    "p_runs_out": 0.33,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 8.0,
-     "spin": 342
-    },
-    "early": {
-     "hours": 8.0,
-     "spin": 308
-    },
-    "late": {
-     "hours": 10.0,
-     "spin": 177
-    }
-   },
-   "skill3_jobs": 6.800000000000001,
-   "line": {
-    "0": 32,
-    "8": 79,
-    "10": 5
-   }
-  },
   {
    "date": "2026-12-28",
    "basis": "schedule",
@@ -89,13 +21,13 @@
      "kind": "car ship"
     },
     {
-     "name": "One Modern",
-     "terminal": "WUT",
+     "name": "Ever Smile",
+     "terminal": "PCT",
      "kind": "container"
     },
     {
-     "name": "Ever Smile",
-     "terminal": "PCT",
+     "name": "One Modern",
+     "terminal": "WUT",
      "kind": "container"
     },
     {
@@ -109,19 +41,19 @@
    "ships": 6,
    "pct": 1,
    "skill3": {
-    "p_runs_out": 1.0,
+    "p_runs_out": 0.99,
     "p_no_jobs": 0.01,
     "mid": {
      "hours": 0.0,
-     "spin": 104
+     "spin": 101
     },
     "early": {
      "hours": 0.0,
-     "spin": 61
+     "spin": 55
     },
     "late": {
      "hours": 0.0,
-     "spin": 165
+     "spin": 169
     }
    },
    "skill": {
@@ -129,11 +61,11 @@
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 273
+     "spin": 319
     },
     "early": {
      "hours": 0.0,
-     "spin": 250
+     "spin": 264
     },
     "late": {
      "hours": 0.0,
@@ -155,13 +87,13 @@
      "kind": "container"
     },
     {
-     "name": "One Modern",
-     "terminal": "WUT",
+     "name": "Ever Smile",
+     "terminal": "PCT",
      "kind": "container"
     },
     {
-     "name": "Ever Smile",
-     "terminal": "PCT",
+     "name": "One Modern",
+     "terminal": "WUT",
      "kind": "container"
     },
     {
@@ -184,15 +116,15 @@
     "p_no_jobs": 0.01,
     "mid": {
      "hours": 6.0,
-     "spin": 13
+     "spin": 31
     },
     "early": {
      "hours": 0.0,
-     "spin": 251
+     "spin": 253
     },
     "late": {
      "hours": 6.0,
-     "spin": 136
+     "spin": 126
     }
    },
    "skill": {
@@ -200,22 +132,22 @@
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 8.0,
-     "spin": 203
+     "spin": 136
     },
     "early": {
      "hours": 8.0,
-     "spin": 167
+     "spin": 124
     },
     "late": {
      "hours": 8.0,
-     "spin": 203
+     "spin": 158
     }
    },
    "skill3_jobs": null,
    "line": {
     "0": 35,
-    "6": 50,
-    "8": 12
+    "6": 49,
+    "8": 14
    }
   },
   {
@@ -253,19 +185,19 @@
    "ships": 5,
    "pct": 1,
    "skill3": {
-    "p_runs_out": 0.98,
-    "p_no_jobs": 0.0,
+    "p_runs_out": 0.99,
+    "p_no_jobs": 0.01,
     "mid": {
      "hours": 8.0,
-     "spin": 93
+     "spin": 87
     },
     "early": {
      "hours": 6.0,
-     "spin": 102
+     "spin": 89
     },
     "late": {
-     "hours": 12.0,
-     "spin": 4
+     "hours": 8.0,
+     "spin": 345
     }
    },
    "skill": {
@@ -273,15 +205,15 @@
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 14.0,
-     "spin": 201
+     "spin": 244
     },
     "early": {
      "hours": 12.0,
-     "spin": 269
+     "spin": 350
     },
     "late": {
-     "hours": 14.0,
-     "spin": 271
+     "hours": 16.0,
+     "spin": 161
     }
    },
    "skill3_jobs": null,
@@ -289,8 +221,8 @@
     "0": 18,
     "6": 25,
     "8": 8,
-    "12": 34,
-    "14": 8,
+    "12": 33,
+    "14": 9,
     "16": 4
    }
   },
@@ -317,16 +249,16 @@
     "p_runs_out": 1.0,
     "p_no_jobs": 0.01,
     "mid": {
-     "hours": 6.0,
-     "spin": 338
+     "hours": 8.0,
+     "spin": 20
     },
     "early": {
      "hours": 0.0,
-     "spin": 318
+     "spin": 304
     },
     "late": {
      "hours": 8.0,
-     "spin": 207
+     "spin": 222
     }
    },
    "skill": {
@@ -334,15 +266,15 @@
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 18.0,
-     "spin": 247
+     "spin": 227
     },
     "early": {
      "hours": 18.0,
-     "spin": 62
+     "spin": 71
     },
     "late": {
      "hours": 20.0,
-     "spin": 251
+     "spin": 139
     }
    },
    "skill3_jobs": null,
@@ -351,12 +283,12 @@
     "6": 18,
     "8": 6,
     "12": 23,
-    "14": 7,
+    "14": 6,
     "16": 4,
-    "18": 28,
-    "20": 6,
-    "22": 3,
-    "24": 4
+    "18": 27,
+    "20": 7,
+    "22": 4,
+    "24": 5
    }
   },
   {
@@ -404,13 +336,13 @@
      "kind": "container"
     },
     {
-     "name": "Cma Cgm Silverstone",
-     "terminal": "EB1",
+     "name": "Glovis Companion",
+     "terminal": "BLAIR",
      "kind": "car ship"
     },
     {
-     "name": "Glovis Companion",
-     "terminal": "BLAIR",
+     "name": "Cma Cgm Silverstone",
+     "terminal": "EB1",
      "kind": "car ship"
     },
     {
@@ -430,39 +362,107 @@
    "pct": 1,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.04,
+    "p_no_jobs": 0.06,
     "mid": {
      "hours": 0.0,
-     "spin": 63
+     "spin": 54
     },
     "early": {
      "hours": 0.0,
-     "spin": 23
+     "spin": 32
     },
     "late": {
      "hours": 0.0,
-     "spin": 99
+     "spin": 87
     }
    },
    "skill": {
-    "p_runs_out": 0.56,
+    "p_runs_out": 0.51,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 266
+     "spin": 272
     },
     "early": {
      "hours": 0.0,
-     "spin": 214
+     "spin": 231
     },
     "late": {
      "hours": 0.0,
-     "spin": 303
+     "spin": 313
     }
    },
    "skill3_jobs": null,
    "line": {
-    "0": 117
+    "0": 116
+   }
+  },
+  {
+   "date": "2027-01-03",
+   "basis": "schedule",
+   "list": [
+    {
+     "name": "Ever Strong",
+     "terminal": "PCT",
+     "kind": "container"
+    },
+    {
+     "name": "Ym Wellhead",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
+    {
+     "name": "Thalatta",
+     "terminal": "EB1",
+     "kind": "car ship"
+    },
+    {
+     "name": "Lyra Leader",
+     "terminal": "BLAIR",
+     "kind": "car ship"
+    }
+   ],
+   "grain": null,
+   "no_work": false,
+   "ships": 4,
+   "pct": 1,
+   "skill3": {
+    "p_runs_out": 1.0,
+    "p_no_jobs": 0.01,
+    "mid": {
+     "hours": 0.0,
+     "spin": 220
+    },
+    "early": {
+     "hours": 0.0,
+     "spin": 117
+    },
+    "late": {
+     "hours": 0.0,
+     "spin": 331
+    }
+   },
+   "skill": {
+    "p_runs_out": 0.41,
+    "p_no_jobs": 0.0,
+    "mid": {
+     "hours": 8.0,
+     "spin": 265
+    },
+    "early": {
+     "hours": 8.0,
+     "spin": 196
+    },
+    "late": {
+     "hours": 8.0,
+     "spin": 322
+    }
+   },
+   "skill3_jobs": null,
+   "line": {
+    "0": 34,
+    "8": 74,
+    "10": 4
    }
   }
  ]
