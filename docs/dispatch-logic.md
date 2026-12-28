@@ -99,3 +99,4 @@ Nothing here assumes which job *you* want. Your preferences go in your own agent
 ## Payroll year (from the user's PMA pay stubs, 2026-12-26)
 - Stubs carry "Pay Period # NN-YYYY". Counting back: period 1 of 2026 = **Sat 12-20-2025 – Fri 12-26-2025**; period 1 of 2025 = Sat 12-21-2024. So the payroll year starts with the **Saturday payroll week that contains Christmas**, and 2027's started **Sat 12-19-2026**.
 - The stubs' YTD "Total Hours Paid For Work" and "Other Paid/Credited Hours" follow that payroll year. Which of them count toward vacation / the 1,300-hour holiday waiver isn't confirmed.
+- **New Year's 2026–27 (user, 2026-12-28):** the user only gets the NYE + NYD holiday pay ($941.60) if they work Tuesday or Wednesday on top of Monday, i.e. the two-shift rule applies this week (Mon–Wed are the only non-holiday weekdays). The waiver did not cover it.
