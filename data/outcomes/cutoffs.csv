@@ -20,3 +20,4 @@ date,shift,kind,hours,spin,bound,notes
 2026-11-20,day,skill3,20,211,exact,"Reported: last skill 3 went to a B at 20 hrs, spin 211."
 2026-12-12,day,skill3,0,155,exact,"Reported: last strad went 2 people ahead of the user (0 hrs, spin 158), so ~0/155."
 2026-12-13,day,skill3,8,248,exact,"Reported: last strad went to a B at 8 hrs, spin 248."
+2026-12-28,day,skill3,0,248,exact,"Reported: last strad went one person ahead of the user (0 hrs, spin 250)."
