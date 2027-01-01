@@ -1,145 +1,18 @@
 {
- "made": "2026-12-28T00:20-08:00",
+ "made": "2027-01-01T14:11-08:00",
  "days": [
   {
-   "date": "2026-12-28",
-   "basis": "board",
+   "date": "2027-01-02",
+   "basis": "schedule",
    "list": [
     {
-     "name": "Ym Throne",
-     "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
-     "name": "R.J. Pfeiffer",
+     "name": "Matson Anchorage",
      "terminal": "MATSON/WST",
      "kind": "container"
     },
     {
-     "name": "Ever Elite",
-     "terminal": "PCT",
-     "kind": "ship"
-    },
-    {
-     "name": "Morning Crest",
-     "terminal": "EB1",
-     "kind": "car ship"
-    }
-   ],
-   "grain": 1,
-   "no_work": false,
-   "ships": 4,
-   "pct": 1,
-   "skill3": {
-    "p_runs_out": 0.96,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 0.0,
-     "spin": 223
-    },
-    "early": {
-     "hours": 0.0,
-     "spin": 186
-    },
-    "late": {
-     "hours": 0.0,
-     "spin": 251
-    }
-   },
-   "skill": {
-    "p_runs_out": 0.0,
-    "p_no_jobs": 0.0
-   },
-   "skill3_jobs": 18.9,
-   "line": {
-    "0": 97
-   }
-  },
-  {
-   "date": "2026-12-29",
-   "basis": "schedule",
-   "list": [
-    {
-     "name": "Ym Throne",
-     "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
-     "name": "One Modern",
-     "terminal": "WUT",
-     "kind": "container"
-    },
-    {
-     "name": "Ever Smile",
-     "terminal": "PCT",
-     "kind": "container"
-    },
-    {
-     "name": "Morning Claire",
-     "terminal": "T7",
-     "kind": "car ship"
-    },
-    {
-     "name": "Morning Claire",
-     "terminal": "EB1",
-     "kind": "car ship"
-    }
-   ],
-   "grain": null,
-   "no_work": false,
-   "ships": 5,
-   "pct": 1,
-   "skill3": {
-    "p_runs_out": 1.0,
-    "p_no_jobs": 0.01,
-    "mid": {
-     "hours": 6.0,
-     "spin": 8
-    },
-    "early": {
-     "hours": 0.0,
-     "spin": 229
-    },
-    "late": {
-     "hours": 6.0,
-     "spin": 262
-    }
-   },
-   "skill": {
-    "p_runs_out": 0.01,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 8.0,
-     "spin": 141
-    },
-    "early": {
-     "hours": 6.0,
-     "spin": 348
-    },
-    "late": {
-     "hours": 8.0,
-     "spin": 251
-    }
-   },
-   "skill3_jobs": null,
-   "line": {
-    "0": 35,
-    "6": 45,
-    "8": 17
-   }
-  },
-  {
-   "date": "2026-12-30",
-   "basis": "schedule",
-   "list": [
-    {
      "name": "Budapest Express",
      "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
-     "name": "Ever Mach",
-     "terminal": "PCT",
      "kind": "container"
     },
     {
@@ -147,162 +20,6 @@
      "terminal": "EB1",
      "kind": "car ship"
     },
-    {
-     "name": "Crystal Ace",
-     "terminal": "BLAIR",
-     "kind": "car ship"
-    },
-    {
-     "name": "Matson Kodiak",
-     "terminal": "MATSON/WST",
-     "kind": "container"
-    }
-   ],
-   "grain": null,
-   "no_work": false,
-   "ships": 5,
-   "pct": 1,
-   "skill3": {
-    "p_runs_out": 0.98,
-    "p_no_jobs": 0.01,
-    "mid": {
-     "hours": 8.0,
-     "spin": 143
-    },
-    "early": {
-     "hours": 6.0,
-     "spin": 255
-    },
-    "late": {
-     "hours": 12.0,
-     "spin": 79
-    }
-   },
-   "skill": {
-    "p_runs_out": 0.03,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 14.0,
-     "spin": 297
-    },
-    "early": {
-     "hours": 12.0,
-     "spin": 331
-    },
-    "late": {
-     "hours": 14.0,
-     "spin": 350
-    }
-   },
-   "skill3_jobs": null,
-   "line": {
-    "0": 18,
-    "6": 24,
-    "8": 9,
-    "12": 30,
-    "14": 11,
-    "16": 5
-   }
-  },
-  {
-   "date": "2026-12-31",
-   "basis": "schedule",
-   "list": [
-    {
-     "name": "Budapest Express",
-     "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
-     "name": "Ever Mach",
-     "terminal": "PCT",
-     "kind": "container"
-    }
-   ],
-   "grain": null,
-   "no_work": false,
-   "ships": 2,
-   "pct": 1,
-   "skill3": {
-    "p_runs_out": 1.0,
-    "p_no_jobs": 0.01,
-    "mid": {
-     "hours": 8.0,
-     "spin": 48
-    },
-    "early": {
-     "hours": 0.0,
-     "spin": 301
-    },
-    "late": {
-     "hours": 8.0,
-     "spin": 234
-    }
-   },
-   "skill": {
-    "p_runs_out": 0.61,
-    "p_no_jobs": 0.0,
-    "mid": {
-     "hours": 18.0,
-     "spin": 245
-    },
-    "early": {
-     "hours": 18.0,
-     "spin": 73
-    },
-    "late": {
-     "hours": 20.0,
-     "spin": 237
-    }
-   },
-   "skill3_jobs": null,
-   "line": {
-    "0": 13,
-    "6": 17,
-    "8": 7,
-    "12": 22,
-    "14": 7,
-    "16": 5,
-    "18": 25,
-    "20": 8,
-    "22": 4,
-    "24": 5
-   }
-  },
-  {
-   "date": "2027-01-01",
-   "basis": "schedule",
-   "list": [
-    {
-     "name": "Budapest Express",
-     "terminal": "HUSKY",
-     "kind": "container"
-    },
-    {
-     "name": "Matson Tacoma",
-     "terminal": "MATSON/WST",
-     "kind": "container"
-    }
-   ],
-   "grain": null,
-   "no_work": true,
-   "ships": 2,
-   "pct": 0,
-   "skill3": {
-    "p_runs_out": null,
-    "p_no_jobs": null
-   },
-   "skill": {
-    "p_runs_out": null,
-    "p_no_jobs": null
-   },
-   "skill3_jobs": null,
-   "line": {}
-  },
-  {
-   "date": "2027-01-02",
-   "basis": "schedule",
-   "list": [
     {
      "name": "Ever Strong",
      "terminal": "PCT",
@@ -312,21 +29,6 @@
      "name": "Ym Wellhead",
      "terminal": "HUSKY",
      "kind": "container"
-    },
-    {
-     "name": "Cma Cgm Silverstone",
-     "terminal": "EB1",
-     "kind": "car ship"
-    },
-    {
-     "name": "Glovis Companion",
-     "terminal": "BLAIR",
-     "kind": "car ship"
-    },
-    {
-     "name": "Istra Ace",
-     "terminal": "EB1",
-     "kind": "car ship"
     },
     {
      "name": "Maunawili",
@@ -340,45 +42,55 @@
    "pct": 1,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.04,
+    "p_no_jobs": 0.01,
     "mid": {
      "hours": 0.0,
-     "spin": 59
+     "spin": 70
     },
     "early": {
      "hours": 0.0,
-     "spin": 28
+     "spin": 39
     },
     "late": {
      "hours": 0.0,
-     "spin": 91
+     "spin": 108
     }
    },
    "skill": {
-    "p_runs_out": 0.57,
+    "p_runs_out": 0.04,
     "p_no_jobs": 0.0,
     "mid": {
      "hours": 0.0,
-     "spin": 278
+     "spin": 321
     },
     "early": {
      "hours": 0.0,
-     "spin": 227
+     "spin": 305
     },
     "late": {
      "hours": 0.0,
-     "spin": 316
+     "spin": 335
     }
    },
    "skill3_jobs": null,
    "line": {
-    "0": 117
+    "0": 115
    }
   },
   {
    "date": "2027-01-03",
    "basis": "schedule",
    "list": [
+    {
+     "name": "Matson Anchorage",
+     "terminal": "MATSON/WST",
+     "kind": "container"
+    },
+    {
+     "name": "Budapest Express",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
     {
      "name": "Ever Strong",
      "terminal": "PCT",
@@ -393,54 +105,395 @@
      "name": "Thalatta",
      "terminal": "EB1",
      "kind": "car ship"
+    }
+   ],
+   "grain": null,
+   "no_work": false,
+   "ships": 5,
+   "pct": 1,
+   "skill3": {
+    "p_runs_out": 1.0,
+    "p_no_jobs": 0.0,
+    "mid": {
+     "hours": 0.0,
+     "spin": 322
+    },
+    "early": {
+     "hours": 0.0,
+     "spin": 213
+    },
+    "late": {
+     "hours": 8.0,
+     "spin": 51
+    }
+   },
+   "skill": {
+    "p_runs_out": 0.01,
+    "p_no_jobs": 0.0,
+    "mid": {
+     "hours": 8.0,
+     "spin": 315
+    },
+    "early": {
+     "hours": 8.0,
+     "spin": 289
+    },
+    "late": {
+     "hours": 8.0,
+     "spin": 334
+    }
+   },
+   "skill3_jobs": null,
+   "line": {
+    "0": 32,
+    "8": 78,
+    "10": 5
+   }
+  },
+  {
+   "date": "2027-01-04",
+   "basis": "schedule",
+   "list": [
+    {
+     "name": "Matson Anchorage",
+     "terminal": "MATSON/WST",
+     "kind": "container"
+    },
+    {
+     "name": "Ym Wellhead",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
+    {
+     "name": "Ever Smile",
+     "terminal": "PCT",
+     "kind": "container"
+    },
+    {
+     "name": "Lake Qaraoun",
+     "terminal": "EB1",
+     "kind": "car ship"
     },
     {
      "name": "Lyra Leader",
      "terminal": "BLAIR",
      "kind": "car ship"
+    },
+    {
+     "name": "Matson Tacoma",
+     "terminal": "MATSON/WST",
+     "kind": "container"
+    }
+   ],
+   "grain": null,
+   "no_work": false,
+   "ships": 6,
+   "pct": 1,
+   "skill3": {
+    "p_runs_out": 0.98,
+    "p_no_jobs": 0.0,
+    "mid": {
+     "hours": 0.0,
+     "spin": 140
+    },
+    "early": {
+     "hours": 0.0,
+     "spin": 103
+    },
+    "late": {
+     "hours": 0.0,
+     "spin": 203
+    }
+   },
+   "skill": {
+    "p_runs_out": 0.0,
+    "p_no_jobs": 0.0
+   },
+   "skill3_jobs": null,
+   "line": {
+    "0": 96
+   }
+  },
+  {
+   "date": "2027-01-05",
+   "basis": "schedule",
+   "list": [
+    {
+     "name": "Matson Anchorage",
+     "terminal": "MATSON/WST",
+     "kind": "container"
+    },
+    {
+     "name": "Ym Wellhead",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
+    {
+     "name": "Ever Smile",
+     "terminal": "PCT",
+     "kind": "container"
+    },
+    {
+     "name": "Matson Tacoma",
+     "terminal": "MATSON/WST",
+     "kind": "container"
+    },
+    {
+     "name": "Santa Rita Maersk",
+     "terminal": "HUSKY",
+     "kind": "container"
+    }
+   ],
+   "grain": null,
+   "no_work": false,
+   "ships": 5,
+   "pct": 1,
+   "skill3": {
+    "p_runs_out": 0.99,
+    "p_no_jobs": 0.0,
+    "mid": {
+     "hours": 6.0,
+     "spin": 64
+    },
+    "early": {
+     "hours": 0.0,
+     "spin": 254
+    },
+    "late": {
+     "hours": 6.0,
+     "spin": 253
+    }
+   },
+   "skill": {
+    "p_runs_out": 0.0,
+    "p_no_jobs": 0.0
+   },
+   "skill3_jobs": null,
+   "line": {
+    "0": 35,
+    "6": 49,
+    "8": 14
+   }
+  },
+  {
+   "date": "2027-01-06",
+   "basis": "schedule",
+   "list": [
+    {
+     "name": "Matson Anchorage",
+     "terminal": "MATSON/WST",
+     "kind": "container"
+    },
+    {
+     "name": "Matson Tacoma",
+     "terminal": "MATSON/WST",
+     "kind": "container"
+    },
+    {
+     "name": "Santa Rita Maersk",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
+    {
+     "name": "Tirranna",
+     "terminal": "EB1",
+     "kind": "car ship"
+    },
+    {
+     "name": "Ym Mandate",
+     "terminal": "WUT",
+     "kind": "container"
+    },
+    {
+     "name": "Tirranna",
+     "terminal": "Unspecified",
+     "kind": "car ship"
+    }
+   ],
+   "grain": null,
+   "no_work": false,
+   "ships": 6,
+   "pct": 0,
+   "skill3": {
+    "p_runs_out": 1.0,
+    "p_no_jobs": 0.01,
+    "mid": {
+     "hours": 6.0,
+     "spin": 285
+    },
+    "early": {
+     "hours": 0.0,
+     "spin": 286
+    },
+    "late": {
+     "hours": 8.0,
+     "spin": 160
+    }
+   },
+   "skill": {
+    "p_runs_out": 0.0,
+    "p_no_jobs": 0.0
+   },
+   "skill3_jobs": null,
+   "line": {
+    "0": 18,
+    "6": 25,
+    "8": 8,
+    "12": 32,
+    "14": 9,
+    "16": 4
+   }
+  },
+  {
+   "date": "2027-01-07",
+   "basis": "schedule",
+   "list": [
+    {
+     "name": "Matson Tacoma",
+     "terminal": "MATSON/WST",
+     "kind": "container"
+    },
+    {
+     "name": "Santa Rita Maersk",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
+    {
+     "name": "Ym Mandate",
+     "terminal": "WUT",
+     "kind": "container"
+    },
+    {
+     "name": "Glovis Companion",
+     "terminal": "BLAIR",
+     "kind": "car ship"
+    },
+    {
+     "name": "Cma Cgm Silverstone",
+     "terminal": "EB1",
+     "kind": "car ship"
+    },
+    {
+     "name": "Istra Ace",
+     "terminal": "EB1",
+     "kind": "car ship"
+    }
+   ],
+   "grain": null,
+   "no_work": false,
+   "ships": 6,
+   "pct": 0,
+   "skill3": {
+    "p_runs_out": 1.0,
+    "p_no_jobs": 0.01,
+    "mid": {
+     "hours": 6.0,
+     "spin": 303
+    },
+    "early": {
+     "hours": 0.0,
+     "spin": 267
+    },
+    "late": {
+     "hours": 8.0,
+     "spin": 240
+    }
+   },
+   "skill": {
+    "p_runs_out": 0.0,
+    "p_no_jobs": 0.0
+   },
+   "skill3_jobs": null,
+   "line": {
+    "0": 11,
+    "6": 15,
+    "8": 5,
+    "12": 19,
+    "14": 6,
+    "16": 3,
+    "18": 25,
+    "20": 6,
+    "22": 2,
+    "24": 3
+   }
+  },
+  {
+   "date": "2027-01-08",
+   "basis": "schedule",
+   "list": [
+    {
+     "name": "Matson Tacoma",
+     "terminal": "MATSON/WST",
+     "kind": "container"
+    },
+    {
+     "name": "Santa Rita Maersk",
+     "terminal": "HUSKY",
+     "kind": "container"
+    },
+    {
+     "name": "Crystal Ace",
+     "terminal": "BLAIR",
+     "kind": "car ship"
+    },
+    {
+     "name": "Manulani",
+     "terminal": "MATSON/WST",
+     "kind": "container"
     }
    ],
    "grain": null,
    "no_work": false,
    "ships": 4,
-   "pct": 1,
+   "pct": 0,
    "skill3": {
     "p_runs_out": 1.0,
-    "p_no_jobs": 0.03,
+    "p_no_jobs": 0.01,
     "mid": {
-     "hours": 0.0,
-     "spin": 221
+     "hours": 8.0,
+     "spin": 192
     },
     "early": {
-     "hours": 0.0,
-     "spin": 124
+     "hours": 6.0,
+     "spin": 202
     },
     "late": {
-     "hours": 0.0,
-     "spin": 335
+     "hours": 14.0,
+     "spin": 70
     }
    },
    "skill": {
-    "p_runs_out": 0.5,
+    "p_runs_out": 0.04,
     "p_no_jobs": 0.0,
     "mid": {
-     "hours": 8.0,
-     "spin": 283
+     "hours": 24.0,
+     "spin": 338
     },
     "early": {
-     "hours": 8.0,
-     "spin": 205
+     "hours": 24.0,
+     "spin": 270
     },
     "late": {
-     "hours": 8.0,
-     "spin": 335
+     "hours": 30.0,
+     "spin": 30
     }
    },
    "skill3_jobs": null,
    "line": {
-    "0": 34,
-    "8": 75,
-    "10": 4
+    "0": 7,
+    "6": 10,
+    "8": 4,
+    "12": 13,
+    "14": 4,
+    "16": 2,
+    "18": 17,
+    "20": 4,
+    "22": 2,
+    "24": 21,
+    "26": 4,
+    "28": 1,
+    "30": 2,
+    "32": 2
    }
   }
  ]
