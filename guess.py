@@ -154,7 +154,7 @@ def guess(day, runs, boards):
         here = world["board"][day]
         grain = sum(t.replace(" ", "").upper().startswith(("CG", "C.G")) for _, t, _ in boards[day])
     else:
-        here = [v for v in world["vessels"] if sim.on_shift(v, day, dt.timedelta(0)) and outlook.day_shift(v)]
+        here = outlook.one_pct_ship([v for v in world["vessels"] if sim.on_shift(v, day, dt.timedelta(0)) and outlook.day_shift(v)])
         grain = None   # the NWSA schedule doesn't list grain ships; only the board shows them
     kinds = {"Container": "container", "Car Carrier": "car ship", "Ro-Ro": "ro-ro", "Multipurpose": "multipurpose"}
     ship_list = [{"name": v["vessel"].title(), "terminal": outlook.TERMINAL.get(v["terminal"].upper(), v["terminal"]),

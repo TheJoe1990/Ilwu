@@ -111,7 +111,7 @@ def demand(world, P, delays):
         # Weekends/holidays pay OT, so companies order less labor (and more B men show up; see simulate()).
         wk = P["weekend_jobs_factor"] if d["full"] else 1.0
         in_port = [v for v, dl in zip(world["vessels"], delays) if dl is not None and on_shift(v, d["day"], dl)]
-        here = [v for v in in_port if outlook.day_shift(v)]
+        here = outlook.one_pct_ship([v for v in in_port if outlook.day_shift(v)])
         if d["day"] in world.get("board", {}):   # the posted board is the real ship list: no slips or misses
             here = world["board"][d["day"]]
         day0 = dt.datetime.combine(d["day"], dt.time(0))
@@ -147,7 +147,10 @@ def draw_delays(world, P, rng):
     """One plausible version of the schedule: each ship slips (or rarely misses the window entirely)."""
     out = []
     for v in world["vessels"]:
-        if rng.random() < P["vessel_miss_prob"] and v["status"] != "At berth":
+        # PCT calls not yet at berth missed the day board more often (2 of ~14 single calls, 11-01..01-01, besides
+        # the overlap rule in outlook.one_pct_ship); other ships use the general rate.
+        miss = P.get("pct_miss_prob", P["vessel_miss_prob"]) if v["terminal"].upper() == "PCT" else P["vessel_miss_prob"]
+        if rng.random() < miss and v["status"] != "At berth":
             out.append(None)
             continue
         sd = P["berth_slip_sd_h"] if v["status"] == "At berth" else P["eta_slip_sd_h"]

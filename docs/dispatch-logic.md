@@ -100,3 +100,9 @@ Nothing here assumes which job *you* want. Your preferences go in your own agent
 - Stubs carry "Pay Period # NN-YYYY". Counting back: period 1 of 2026 = **Sat 12-20-2025 – Fri 12-26-2025**; period 1 of 2025 = Sat 12-21-2024. So the payroll year starts with the **Saturday payroll week that contains Christmas**, and 2027's started **Sat 12-19-2026**.
 - The stubs' YTD "Total Hours Paid For Work" and "Other Paid/Credited Hours" follow that payroll year. Which of them count toward vacation / the 1,300-hour holiday waiver isn't confirmed.
 - **New Year's 2026–27 (user, 2026-12-28):** the user only gets the NYE + NYD holiday pay ($941.60) if they work Tuesday or Wednesday on top of Monday, i.e. the two-shift rule applies this week (Mon–Wed are the only non-holiday weekdays). The waiver did not cover it.
+
+## Why PCT predictions missed (board check 2026-11-01 .. 2027-01-01)
+- ~17 Evergreen calls; 5 never appeared on a day board. Three were the **second of two overlapping PCT calls** (EVER MATCH with EVER SIGMA 12-01, EVER MEMO with EVER SHINE 12-12, EVER SMILE with EVER ELITE 12-28): only one PCT ship is ever on the day board at a time. The model now keeps one PCT ship per day (the first in; outlook.one_pct_ship).
+- The other two were holiday-week calls (EVER MEED over Christmas Eve, EVER MACH 12-29..31 over New Year's Eve), still "In transit" the day before. Treat PCT calls near 6-hour holiday days as doubtful. `pct_miss_prob` 0.15 for PCT calls not yet at berth.
+- Calls that did work often ran about a day off the schedule: EVER MAGIC and EVER STEADY started a day late, and EVER MAGIC and EVER ELITE worked a day past their listed ETD. An "At berth" status was reliable; "In transit" wasn't.
+- Rule of thumb: believe a PCT day when the ship is At berth or on the posted board; otherwise it's a maybe.

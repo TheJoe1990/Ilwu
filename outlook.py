@@ -65,6 +65,14 @@ def stays_for_day(v, day, delay=dt.timedelta(0)):
     return v["type"] == "Car Carrier" or not (etd.date() == day and etd.time() < DAY_ETD_CUTOFF)
 
 
+def one_pct_ship(vessels, day=None):
+    """Keep at most one Evergreen (PCT) ship per day shift: the one that got in first.
+    Board check 2026-11-01..2027-01-01: when two PCT calls overlapped (EVER MATCH + EVER SIGMA 12-01,
+    EVER SHINE + EVER MEMO 12-12, EVER ELITE + EVER SMILE 12-28) only one was ever on the day board."""
+    pct = sorted((v for v in vessels if v["terminal"].upper() == "PCT"), key=lambda v: v["eta"])
+    return [v for v in vessels if v["terminal"].upper() != "PCT" or v is pct[0]]
+
+
 def day_shift(v):
     return v["terminal"].upper() not in NIGHT_ONLY
 
